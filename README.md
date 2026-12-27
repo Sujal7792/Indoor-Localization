@@ -26,28 +26,28 @@ This project implements an end-to-end indoor ranging/localization pipeline:
 
 Repository Structure
 
-.
-├── README.md
-├── main.py                                  # End-to-end simulation demo (tracking + localization)
-├── lab1_experiments.py                      # Lab 1 experiments
-├── lab3_experiments.py                      # Lab 3 experiments
-├── signals.py                               # Chirp/signal generation utilities
-├── channel.py                               # Channel model utilities
-├── tof.py                                   # Time-of-flight estimation
-├── twr.py                                   # Clock model and two-way ranging (SS/DS-TWR)
-├── phase.py                                 # Multi-tone phase utilities
-├── phase_track.py                           # SDR phase-recording analysis / Plot 10 generation
-├── hybrid.py                                # Hybrid ToF + phase ranging
-├── multipath.py                             # Multipath channel + first-path detection
-├── localization.py                          # Anchor geometry and 2D localization (LS/GN)
-├── setup.py                                 # Setup/helpers
-├── sdr_step1.grc / sdr_step1.py             # GNU Radio flowgraph (step 1)
-├── sdr_step2_phase.grc / sdr_step2_phase.py # GNU Radio phase-ranging flowgraph
-├── plots/                                   # Generated plots/results
-├── Indoor_Localization_IEEE_Report.pdf      # IEEE-format project report
-├── Indoor_Localization_IEEE_FinalReport.pdf # Final report
-├── Indoor_Localization_Presentation_15_Slides.pptx
-└── project submission.zip                   # Submission package
+Indoor-Localization/
+|-- README.md
+|-- main.py                                   # End-to-end simulation demo (tracking + localization)
+|-- lab1_experiments.py                       # Lab 1 experiments
+|-- lab3_experiments.py                       # Lab 3 experiments
+|-- signals.py                                # Chirp/signal generation utilities
+|-- channel.py                                # Channel model utilities
+|-- tof.py                                    # Time-of-flight estimation
+|-- twr.py                                    # Clock model and two-way ranging (SS/DS-TWR)
+|-- phase.py                                  # Multi-tone phase utilities
+|-- phase_track.py                            # SDR phase-recording analysis / Plot 10 generation
+|-- hybrid.py                                 # Hybrid ToF + phase ranging
+|-- multipath.py                              # Multipath channel + first-path detection
+|-- localization.py                           # Anchor geometry and 2D localization (LS/GN)
+|-- setup.py                                  # Setup/helpers
+|-- sdr_step1.grc / sdr_step1.py              # GNU Radio flowgraph (step 1)
+|-- sdr_step2_phase.grc / sdr_step2_phase.py  # GNU Radio phase-ranging flowgraph
+|-- plots/                                    # Generated plots/results
+|-- Indoor_Localization_IEEE_Report.pdf       # IEEE-format project report
+|-- Indoor_Localization_IEEE_FinalReport.pdf  # Final report
+|-- Indoor_Localization_Presentation_15_Slides.pptx
+`-- project submission.zip                    # Submission package
 
 System Workflow
 
