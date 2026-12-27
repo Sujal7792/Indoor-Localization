@@ -24,8 +24,10 @@ This project implements an end-to-end indoor ranging/localization pipeline:
 - 2D localization using multiple anchors (Least Squares / Gauss-Newton).
 - Hardware validation of carrier-phase ranging with ADALM-Pluto SDR and GNU Radio.
 
-Repository Structure
 
+## Repository Structure
+
+```text
 Indoor-Localization\
 ├── README.md
 ├── main.py                         <-- End-to-end simulation demo (tracking + localization)
